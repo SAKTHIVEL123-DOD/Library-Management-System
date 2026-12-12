@@ -1,0 +1,20 @@
+ID: 101
+Name: C Programming
+Author: Dennis Ritchie
+Price: 500.00
+Status: AVAILABLE
+ID: 102
+Name: C Data Structures
+Author: Narasimha Karumanchi
+Price: 600.00
+Status: AVAILABLE
+ID: 103
+Name: C Algorithms
+Author: Robert Sedgewick
+Price: 700.00
+Status: AVAILABLE
+ID: 104
+Name: C Programming Basics
+Author: Brian Kernighan
+Price: 400.00
+Status: AVAILABLE

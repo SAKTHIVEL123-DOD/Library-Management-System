@@ -1,0 +1,10 @@
+# Executable files
+*.exe
+
+# Compiler generated files
+*.o
+*.i
+*.s
+
+# VS Code settings
+.vscode/
